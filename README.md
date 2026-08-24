@@ -63,3 +63,17 @@ ARIA is built on a 5-layer enterprise pipeline:
 │    • Visual Risk-Heatmap UI (Green/Yellow/Red)         │
 │    • Explainable AI (XAI) Reasoning Chains             │
 └────────────────────────────────────────────────────────┘
+🛠️ Tech Stack & IBM Ecosystem Integration
+AI & Agentic Orchestration: IBM Bob (Parallel Sub-Agents, Literate Coding)  
+Enterprise Models: IBM watsonx.ai  
+Backend Framework: Python 3.11+
+Dashboard / UI: Streamlit / Risk-Heatmap Interface
+aria-project/
+├── .github/
+├── docs/                 # Architectural blueprints & documentation
+├── reports/              # Exported IBM Bob task logs (Bobalytics)
+├── src/                  # Core source code (To be committed during hackathon)
+│   └── .gitkeep
+├── .gitignore
+├── LICENSE
+└── README.md
